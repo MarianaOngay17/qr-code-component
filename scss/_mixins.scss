@@ -1,0 +1,25 @@
+@use 'variables' as v;
+@use 'sass:color';
+
+@mixin telefono {
+    @media (min-width: v.$telefono) {
+        @content;
+    }
+}
+@mixin desktop {
+    @media (min-width: v.$desktop) {
+        @content;
+    }
+}
+
+@mixin grid($columnas, $espaciado ) {
+    display: grid;
+    gap: $espaciado;
+    grid-template-columns: repeat($columnas, 1fr);
+}
+
+@mixin contenedor-sm {
+    width: min(95%, 20rem);
+    margin: 0 auto;
+    border-radius: 5%;
+}

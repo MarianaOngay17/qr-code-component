@@ -1,0 +1,55 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+
+body{
+    background-color: v.$slate300;
+    font-family: v.$fuente_principal;
+}
+
+
+.contenedor{
+    @include m.contenedor-sm;
+    background-color: v.$blanco;
+    padding: 1rem;  
+    margin-top: 5rem;
+    @include m.telefono{
+        margin-top: 0;
+    }
+}
+
+.qr-card{
+     
+    &__contenido{
+        text-align: center;
+        align-items: center;
+    }
+
+    &__imagen{
+        width: 200px;
+        height: 200px;
+        background-image: image-set(
+            url('../images/image-qr-code.png') 1x
+        );
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover; /* o cover */
+        margin: 0 auto;
+        border-radius: 5%;
+        padding: 3rem;
+    }
+
+    &__heading{
+        font-weight: v.$bold;
+        font-size: 1.5rem;
+        margin: 1rem;
+    }
+
+    &__descripcion{
+        color: v.$slate500;
+        font-weight: v.$regular;
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+    }
+
+}
