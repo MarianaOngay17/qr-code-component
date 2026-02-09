@@ -11,16 +11,13 @@ Diseño responsive
 
 ### Comandos
 
-/nom
     npm install
-//sass
+
     npm install -g sass
 
-//una vez para compilar archivo sass
     sass scss/styles.scss css/styles.css
 
-//compilar sass, dejar ejecutando
-sass --watch scss:css
+    sass --watch scss:css
 
 ## Author
 
